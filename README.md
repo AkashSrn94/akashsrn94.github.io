@@ -1,1 +1,17 @@
-# akashsrn94.github.io
+# SAE 1.4 – Se présenter sur Internet
+
+Akash Sriragavan – BUT Réseaux & Télécommunications, 1re année – IUT de Créteil-Vitry (UPEC)
+
+## Contenu du dépôt
+
+| Fichier | Description |
+|---|---|
+| `index.html` | Ma page HTML : mon aide-mémoire Linux |
+| `cv-akash-sriragavan.pdf` | Mon CV |
+| `export-wordpress.xml` | Sauvegarde de mon site WordPress (Outils → Exporter) |
+
+## Liens
+
+- Ma page HTML : https://akashsrn94.github.io
+- Mon site WordPress : https://akashportfolio2.wordpress.com
+- Ma vidéo de présentation : LIEN YOUTUBE
