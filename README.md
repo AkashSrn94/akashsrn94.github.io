@@ -6,7 +6,7 @@ Akash Sriragavan – BUT Réseaux & Télécommunications, 1re année – IUT de 
 
 | Fichier | Description |
 |---|---|
-| [`index.html`] | Ma page HTML : mon CV au format carte de visite |
+| `index.html` | Ma page HTML : mon CV au format carte de visite |
 | `cv-akash-sriragavan.pdf` | Mon CV (PDF) |
 | `presentation-fr-en.pdf` | Ma présentation en français et en anglais |
 | `export-wordpress.xml` | Sauvegarde de mon site WordPress (Outils → Exporter) |
